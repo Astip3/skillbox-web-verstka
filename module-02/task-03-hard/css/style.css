@@ -1,0 +1,90 @@
+body {
+  font-family: "Noto Sans", "Arial", sans-serif;
+}
+
+.text-block h1 {
+  font-family: 'Exo 2';
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 46px;
+  text-align: center;
+}
+
+.text-block p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.text-block blockquote {
+  background: linear-gradient(180deg, #55A7F3 0%, #4764E7 100%);
+  border-radius: 12px;    /* радиус скругления */
+  padding: 20px;          
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  text-align: left;
+  color: #FFFFFF;
+}
+
+.text-block q { 
+  font-style: italic;
+  color: #425CD3;
+}
+
+.text-block h2 {
+  font-family: 'Exo 2';
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 38px;
+  font-style: normal;
+  text-align: left;
+}
+
+.text-block a {
+  font-weight: 500;
+  font-style: Medium;
+  text-decoration: underline;
+  color: #425CD3;
+}
+
+.text-block figure {
+  background-color: #E1EEFF;
+}
+
+.text-block figcaption {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(30, 34, 46, 0.5);
+}
+
+.text-block h3 {
+  font-family: 'Exo 2';
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.text-block th {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+  color: #6C125A;
+  background-color: #F4F6FA;
+}
+
+.text-block td {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  color: #425CD3;
+  background-color: #F4F6FA;
+}

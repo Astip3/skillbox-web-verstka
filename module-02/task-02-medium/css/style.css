@@ -1,0 +1,97 @@
+body {
+  font-family: "Noto Sans", "Arial", sans-serif;
+  color: #1E222E;
+}
+
+.text-block h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 46px;
+  text-align: center;
+}
+
+.text-block h2 {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 38px;
+  text-align: left;
+}
+
+.text-block p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.text-block blockquote {
+  background: linear-gradient(180deg, #55A7F3 0%, #4764E7 100%);
+  border-radius: 12px;
+  padding: 20px;
+  color: #FFFFFF;
+
+  width: 800px;
+  height: 84px;
+
+  text-align: left;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.text-block q { 
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0.04em;
+  font-style: italic;
+  text-align: left;
+  color: #425CD3;
+}
+
+.text-block figure {
+  background-color: #E1EEFF;
+}
+
+.text-block figcaption {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(30, 34, 46, 0.5);
+}
+
+
+.text-block a {
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 22px;
+  text-decoration: underline;
+  color: #425CD3;
+}
+
+.text-block li {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+}
+
+.text-block th {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: left;
+  color: #6C125A;
+  background-color: #F4F6FA;
+}
+
+.text-block td {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  color: #425CD3;
+  background-color: #F4F6FA;
+}
