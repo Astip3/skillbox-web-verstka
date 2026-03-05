@@ -1,0 +1,96 @@
+.advice-card {
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 480px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.advice-card--first {
+    background: #cccccc url(../../images/card_1.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--second {
+    background: #cccccc url(../../images/card_2.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--third {
+    background: #cccccc url(../../images/card_3.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--fourth {
+    background: #cccccc url(../../images/card_4.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--fifth {
+    background: #cccccc url(../../images/card_5.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--sixth {
+    background: #cccccc url(../../images/card_6.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--seventh {
+    background: #cccccc url(../../images/card_7.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card--eighth {
+    background: #cccccc url(../../images/card_8.jpg) no-repeat;
+    background-size: cover;
+}
+
+.advice-card__heading {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.advice-card__img {
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.advice-card__class {
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 16px;
+    color: #FFFFFF;
+
+}
+
+.advice-card__info {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+}
+
+.advice-card__info-name {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    color: #FFFFFF;
+    margin: auto 0 20px;
+}
+
+.advice-card__info-details {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #FFFFFF;
+    background-color: #476BF0;
+    text-align: center;
+    padding: 14px;
+    margin: 0;
+}
