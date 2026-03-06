@@ -1,0 +1,50 @@
+.hero {
+    background-color: #F4F6FA;
+    min-height: calc(100vh - 88px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 100px 0;
+}
+
+.hero__wrapper {
+    display: grid;
+    grid-template-columns: 620px 564px;
+    gap: 56px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero__title {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+    color: #1E222E;
+    margin: 0 0 24px 0;
+}
+
+.hero__slogan {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    margin: 0 0 48px 0;
+}
+
+.hero__links {
+    display: flex;
+    gap: 16px;
+}
+
+.hero__download {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    max-width: 224px;
+    padding: 18px 32px;
+}
+
+.hero__download-icon {
+    padding: 16px;
+}
+
+
